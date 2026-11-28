@@ -42502,9 +42502,16 @@
             "statusCode": 404,
             "timestamp": "2026-11-28T22:15:22.055Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 383,
+            "statusCode": null,
+            "timestamp": "2026-11-28T23:00:23.511Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
@@ -144147,6 +144154,13 @@
             "statusCode": 200,
             "timestamp": "2026-11-28T21:45:20.537Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 352,
+            "statusCode": 200,
+            "timestamp": "2026-11-28T23:00:23.511Z",
+            "incidentOverride": false
           }
         ],
         "worstStatus": "major"
@@ -198557,9 +198571,16 @@
             "statusCode": 200,
             "timestamp": "2026-11-28T22:15:22.055Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 383,
+            "statusCode": null,
+            "timestamp": "2026-11-28T23:00:23.511Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
