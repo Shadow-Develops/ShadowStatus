@@ -171030,9 +171030,16 @@
             "statusCode": 200,
             "timestamp": "2026-12-02T15:30:27.410Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 344,
+            "statusCode": 200,
+            "timestamp": "2026-12-02T16:30:23.661Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
