@@ -122,15 +122,6 @@
           "daysRemaining": null,
           "history": [
             {
-              "day": "2026-09-07",
-              "status": "operational",
-              "checks": 22,
-              "avgResponseTime": 41.22727272727273,
-              "statusCounts": {
-                "operational": 22
-              }
-            },
-            {
               "day": "2026-09-08",
               "status": "operational",
               "checks": 21,
@@ -933,6 +924,15 @@
               "statusCounts": {
                 "operational": 22
               }
+            },
+            {
+              "day": "2026-12-06",
+              "status": "operational",
+              "checks": 1,
+              "avgResponseTime": 33,
+              "statusCounts": {
+                "operational": 1
+              }
             }
           ],
           "uptime": 99.84,
@@ -952,21 +952,12 @@
           "showTarget": true,
           "showHistory": true,
           "status": "operational",
-          "responseTime": 143,
+          "responseTime": 156,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
           "daysRemaining": null,
           "history": [
-            {
-              "day": "2026-09-07",
-              "status": "operational",
-              "checks": 22,
-              "avgResponseTime": 225.4090909090909,
-              "statusCounts": {
-                "operational": 22
-              }
-            },
             {
               "day": "2026-09-08",
               "status": "operational",
@@ -1774,9 +1765,18 @@
               "statusCounts": {
                 "operational": 22
               }
+            },
+            {
+              "day": "2026-12-06",
+              "status": "operational",
+              "checks": 1,
+              "avgResponseTime": 156,
+              "statusCounts": {
+                "operational": 1
+              }
             }
           ],
-          "uptime": 99.59,
+          "uptime": 99.58,
           "incidentStatus": null,
           "affectingIncidents": []
         },
@@ -1793,21 +1793,12 @@
           "showTarget": true,
           "showHistory": true,
           "status": "operational",
-          "responseTime": 141,
+          "responseTime": 209,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
           "daysRemaining": null,
           "history": [
-            {
-              "day": "2026-09-07",
-              "status": "operational",
-              "checks": 22,
-              "avgResponseTime": 225.5,
-              "statusCounts": {
-                "operational": 22
-              }
-            },
             {
               "day": "2026-09-08",
               "status": "operational",
@@ -2615,6 +2606,15 @@
               "statusCounts": {
                 "operational": 22
               }
+            },
+            {
+              "day": "2026-12-06",
+              "status": "operational",
+              "checks": 1,
+              "avgResponseTime": 209,
+              "statusCounts": {
+                "operational": 1
+              }
             }
           ],
           "uptime": 99.64,
@@ -2629,15 +2629,6 @@
       "showGroupStatus": true,
       "showGroupHistory": true,
       "history": [
-        {
-          "day": "2026-09-07",
-          "status": "operational",
-          "checks": 66,
-          "avgResponseTime": 291.030303030303,
-          "statusCounts": {
-            "operational": 66
-          }
-        },
         {
           "day": "2026-09-08",
           "status": "operational",
@@ -3457,9 +3448,18 @@
           "statusCounts": {
             "operational": 110
           }
+        },
+        {
+          "day": "2026-12-06",
+          "status": "operational",
+          "checks": 5,
+          "avgResponseTime": 217.8,
+          "statusCounts": {
+            "operational": 5
+          }
         }
       ],
-      "uptime": 99.56,
+      "uptime": 99.55,
       "monitors": [
         {
           "name": "Documentation",
@@ -3474,7 +3474,7 @@
           "showTarget": true,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 122,
+          "responseTime": 155,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3495,7 +3495,7 @@
           "showTarget": true,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 154,
+          "responseTime": 190,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3516,7 +3516,7 @@
           "showTarget": false,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 153,
+          "responseTime": 228,
           "statusCode": 404,
           "message": "HTTP 404",
           "incidentOverride": false,
@@ -3537,7 +3537,7 @@
           "showTarget": true,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 189,
+          "responseTime": 240,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3558,7 +3558,7 @@
           "showTarget": true,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 190,
+          "responseTime": 276,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3590,7 +3590,7 @@
           "applyToOverall": false,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 191,
+          "responseTime": 348,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3609,7 +3609,7 @@
           "applyToOverall": false,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 192,
+          "responseTime": 311,
           "statusCode": 404,
           "message": "HTTP 404",
           "incidentOverride": false,
@@ -3631,7 +3631,7 @@
           "applyToOverall": false,
           "showHistory": false,
           "status": "operational",
-          "responseTime": 221,
+          "responseTime": 415,
           "statusCode": 200,
           "message": "HTTP 200",
           "incidentOverride": false,
@@ -3659,7 +3659,7 @@
           "applyToOverall": false,
           "notify": false,
           "status": "degraded",
-          "responseTime": 107,
+          "responseTime": 350,
           "statusCode": 200,
           "message": "Partially Degraded Service",
           "incidentOverride": false,
@@ -3676,7 +3676,7 @@
           "applyToOverall": false,
           "notify": false,
           "status": "operational",
-          "responseTime": 108,
+          "responseTime": 384,
           "statusCode": 200,
           "message": "All Systems Operational",
           "incidentOverride": false,
@@ -3693,7 +3693,7 @@
           "applyToOverall": false,
           "notify": false,
           "status": "operational",
-          "responseTime": 106,
+          "responseTime": 347,
           "statusCode": 200,
           "message": "All Systems Operational",
           "incidentOverride": false,
@@ -3705,5 +3705,5 @@
     }
   ],
   "announcements": [],
-  "lastUpdated": "2026-12-05T23:45:25.336Z"
+  "lastUpdated": "2026-12-06T00:00:23.983Z"
 }
