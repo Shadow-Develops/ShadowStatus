@@ -168486,9 +168486,16 @@
             "statusCode": 200,
             "timestamp": "2026-12-10T12:15:21.923Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 134,
+            "statusCode": null,
+            "timestamp": "2026-12-10T13:00:36.871Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
