@@ -152534,9 +152534,16 @@
             "statusCode": 200,
             "timestamp": "2026-12-13T00:00:24.701Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 485,
+            "statusCode": 405,
+            "timestamp": "2026-12-13T00:15:19.190Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
@@ -166846,9 +166853,16 @@
             "statusCode": 200,
             "timestamp": "2026-12-13T00:00:24.701Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 486,
+            "statusCode": 405,
+            "timestamp": "2026-12-13T00:15:19.190Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
