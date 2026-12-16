@@ -113208,9 +113208,16 @@
             "statusCode": 404,
             "timestamp": "2026-12-16T17:15:28.306Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 10001,
+            "statusCode": null,
+            "timestamp": "2026-12-16T17:45:26.236Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
