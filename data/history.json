@@ -70720,9 +70720,16 @@
             "statusCode": 200,
             "timestamp": "2026-12-17T16:45:40.274Z",
             "incidentOverride": false
+          },
+          {
+            "status": "degraded",
+            "responseTime": 10001,
+            "statusCode": null,
+            "timestamp": "2026-12-17T17:30:31.515Z",
+            "incidentOverride": false
           }
         ],
-        "worstStatus": "operational"
+        "worstStatus": "degraded"
       }
     }
   },
